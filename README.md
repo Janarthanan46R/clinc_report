@@ -64,4 +64,4 @@ https://www.kaggle.com/datasets/joniarroba/noshowappointments
 
 ## Author
 
-Created as a beginner Python project to learn data analysis and programming.
+Created by janarthanan
