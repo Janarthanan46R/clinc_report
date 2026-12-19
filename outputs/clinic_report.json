@@ -1,0 +1,22 @@
+{
+    "total_appointments": 110527,
+    "patients_attended": 88208,
+    "patients_missed": 22319,
+    "no_show_percentage": 20.19,
+    "weekday_statistics": {
+        "Monday": 4690,
+        "Tuesday": 5152,
+        "Wednesday": 5093,
+        "Thursday": 3338,
+        "Friday": 4037,
+        "Saturday": 9,
+        "Sunday": 0
+    },
+    "age_group_statistics": {
+        "Children (0-17)": 5997,
+        "Young Adults (18-35)": 6103,
+        "Adults (36-59)": 6977,
+        "Seniors (60+)": 3242,
+        "Unknown": 0
+    }
+}

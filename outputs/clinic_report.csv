@@ -1,0 +1,21 @@
+Clinic Appointment Report
+Total Appointments,110527
+Patients Attended,88208
+Patients Missed,22319
+No-show Percentage,20.19
+
+Weekday,Missed Appointments
+Monday,4690
+Tuesday,5152
+Wednesday,5093
+Thursday,3338
+Friday,4037
+Saturday,9
+Sunday,0
+
+Age Group,Missed Appointments
+Children (0-17),5997
+Young Adults (18-35),6103
+Adults (36-59),6977
+Seniors (60+),3242
+Unknown,0
